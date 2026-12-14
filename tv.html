@@ -1,0 +1,47 @@
+<!doctype html>
+<html lang="tr">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<meta name="robots" content="noindex">
+<meta name="referrer" content="no-referrer">
+<meta http-equiv="Content-Security-Policy" content="default-src 'none'; style-src 'unsafe-inline'; script-src 'unsafe-inline'">
+<title>FUCAX Player</title>
+<style>
+:root { color-scheme: dark; }
+body { margin: 0; min-height: 100vh; display: grid; place-items: center; background: linear-gradient(#222a47, #151a2b) fixed;
+  color: #fff; font: 18px/1.5 system-ui, sans-serif; }
+p { max-width: 26em; padding: 24px; text-align: center; }
+</style>
+</head>
+<body>
+<p id="say" role="status">…</p>
+<script>
+// Google ile TV'ye giriş: TV'nin telefonda açtığı sayfa buraya gönderir, burası
+// nereye dönüleceğini hatırlar, Google'ın yanıtını TV'ye götürür. Yanıt, TV'nin
+// kendi gizli anahtarı (PKCE) olmadan işe yaramaz. Adresler denetlenir: yalnızca
+// hesap sunucusuna gidilir, yalnızca ev ağındaki FUCAX sayfasına dönülür.
+const tr = navigator.language.startsWith('tr');
+const home = /^http:\/\/(192\.168|10\.\d{1,3}|172\.(1[6-9]|2\d|3[01]))\.\d{1,3}\.\d{1,3}:\d{1,5}\/fucax\/[\w-]+=*$/;
+const server = /^https:\/\/[a-z0-9]+\.supabase\.co\/auth\/v1\/authorize\?/;
+const say = (t, e) => { document.getElementById('say').textContent = tr ? t : e; };
+const ask = new URLSearchParams(location.hash.slice(1)), to = ask.get('to') || '', go = ask.get('go') || '';
+const lost = () => say('Yarım kaldı. TV\'deki kodu yeniden okut.', 'That did not finish. Scan the code on the TV again.');
+let back = '';
+try {
+  if (home.test(to) && server.test(go)) sessionStorage.setItem('to', to);
+  back = sessionStorage.getItem('to') || '';
+} catch { /* Saklama kapalı. */ }
+if (/[?&](code|error)=/.test(location.search)) {
+  if (home.test(back)) {
+    sessionStorage.removeItem('to');
+    say('TV\'ye dönülüyor…', 'Going back to the TV…');
+    location.replace(back + location.search);
+  } else lost();
+} else if (back && back === to) {
+  say('Google açılıyor…', 'Opening Google…');
+  location.replace(go);
+} else lost();
+</script>
+</body>
+</html>
