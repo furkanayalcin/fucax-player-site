@@ -69,6 +69,18 @@ section{padding-block:clamp(56px,8vw,112px)}
 .demo span{flex:1;display:grid;justify-items:center;gap:3px;padding:10px 2px;border-radius:32px;font-size:13px;font-weight:700}
 .demo span:first-child{background:#ffffff22}.demo span:first-child svg{color:var(--a)}
 .bar{height:6px;border-radius:4px;background:#ffffff22;margin:34px 0 10px}.bar i{display:block;height:100%;width:62%;border-radius:4px;background:var(--a)}
+/* form */
+.write{display:grid;grid-template-columns:5fr 7fr;gap:clamp(28px,5vw,72px);align-items:start}
+form{background:var(--up);border-radius:28px;padding:clamp(20px,3vw,34px);display:grid;gap:20px}
+fieldset{border:0;margin:0;padding:0;display:flex;flex-wrap:wrap;gap:10px}legend{padding:0;margin-bottom:10px;font-weight:800}
+.kind{position:relative;cursor:pointer}.kind input{position:absolute;opacity:0;inset:0;margin:0;cursor:pointer}
+.kind span{display:block;padding:9px 18px;border-radius:24px;border:1px solid var(--line);font-weight:700}
+.kind input:checked+span{background:var(--a);border-color:var(--a);color:var(--on)}.kind input:focus-visible+span{outline:3px solid var(--ink);outline-offset:3px}
+.field{display:grid;gap:8px;font-weight:800}.field[hidden]{display:none}.field small{font-weight:600;color:var(--soft);font-size:15px}
+.field input,.field textarea{font:inherit;font-weight:600;color:var(--ink);background:var(--bg);border:1px solid #4a5890;border-radius:16px;padding:13px 16px;width:100%}
+.field textarea{min-height:150px;resize:vertical}.trap{position:absolute;left:-9999px}
+button.btn{border:0;font:inherit;font-weight:800;cursor:pointer;justify-self:start}button.btn:disabled{opacity:.6;cursor:wait}
+#said{font-weight:700;margin:0}#said:empty{display:none}#said.bad{color:#ffb4ab}
 /* liste */
 .all{display:grid;grid-template-columns:repeat(3,1fr);gap:34px clamp(24px,4vw,56px);margin-top:44px}
 .all h3{margin-bottom:6px}
@@ -91,7 +103,7 @@ footer nav{display:flex;flex-wrap:wrap;gap:8px 26px;margin:16px 0}
 @media(max-width:860px){
  header .in>a:not(.brand,.go){display:none}
  .facts{grid-template-columns:1fr 1fr}.pair,.pair.flip{grid-template-columns:1fr}.pair.flip>:first-child{order:0}
- .all,.steps,.get{grid-template-columns:1fr}.stage .phone{width:27%;right:0}
+ .all,.steps,.get,.write{grid-template-columns:1fr}.stage .phone{width:27%;right:0}
 }
 @media(max-width:600px){
  #stars{display:none}
@@ -106,7 +118,7 @@ footer nav{display:flex;flex-wrap:wrap;gap:8px 26px;margin:16px 0}
 <body>
 <header><div class="in">
 <a class="brand" href="#top"><img src="img/logo.webp" width="50" height="31" alt="">FUCAX PLAYER</a>
-<a href="#ozellikler">Özellikler</a><a href="#fark">Farkı</a><a href="#sorular">Sorular</a>
+<a href="#ozellikler">Özellikler</a><a href="#fark">Farkı</a><a href="#sorular">Sorular</a><a href="#yaz">Bize yaz</a>
 <a class="go" href="#indir">Ücretsiz indir</a>
 </div></header>
 
@@ -214,6 +226,21 @@ footer nav{display:flex;flex-wrap:wrap;gap:8px 26px;margin:16px 0}
 <details><summary>Google ile giriş ne işe yarar?</summary><p>Ayrı bir şifre belirlemeden girersin. Google'dan yalnızca e-posta adresin, adın ve profil resmin alınır; hesabını tanımak için kullanılır.</p></details>
 <details><summary>iPhone, iPad ya da Mac için var mı?</summary><p>Şimdilik yok. Bugün Android telefon ve tablet, Android TV, Google TV ve Windows için var.</p></details>
 </div></section>
+
+<section id="yaz" style="background:#101731"><div class="in write">
+<div><h2>Bize yaz</h2><p class="lead" style="margin-top:16px">İsteğin, önerin, şikâyetin ya da bulduğun bir hata mı var? Yaz, okuyalım.</p>
+<p class="soft" style="margin-top:16px">Hata yazıyorsan ne yaparken olduğunu da ekle; daha çabuk buluruz.</p></div>
+<form id="form" novalidate>
+<fieldset><legend>Ne yazmak istiyorsun?</legend>
+<label class="kind"><input type="radio" name="kind" value="wish" checked><span>İstek</span></label><label class="kind"><input type="radio" name="kind" value="idea"><span>Öneri</span></label><label class="kind"><input type="radio" name="kind" value="complaint"><span>Şikâyet</span></label><label class="kind"><input type="radio" name="kind" value="bug"><span>Hata</span></label><label class="kind"><input type="radio" name="kind" value="other"><span>Diğer</span></label></fieldset>
+<label class="field">Mesajın<textarea name="body" maxlength="3000" required aria-describedby="keep"></textarea><small id="keep">Şifreni ya da liste adresini yazma.</small></label>
+<label class="field" id="dev" hidden>Cihazın ve uygulamanın sürümü (isteğe bağlı)<input name="device" maxlength="120" autocomplete="off" placeholder="Ör. Android TV, 1.17.24"></label>
+<label class="field">E-postan (isteğe bağlı)<input name="contact" type="email" maxlength="120" autocomplete="email"><small>Yanıt istiyorsan yaz.</small></label>
+<label class="trap" aria-hidden="true">Boş bırak<input name="website" tabindex="-1" autocomplete="off"></label>
+<button class="btn" type="submit">Gönder</button>
+<p id="said" role="status"></p>
+<p class="small">Mesajını yalnızca FUCAX yönetimi okur, en çok 1 yıl saklanır. <a href="gizlilik.html">Gizlilik politikası</a></p>
+</form></div></section>
 </main>
 
 <footer><div class="in small">
@@ -235,6 +262,18 @@ dots.innerHTML=colors.map(([n,c],i)=>`<button type="button" style="--c:${c}" dat
 dots.addEventListener('click',e=>{const b=e.target.closest('button');if(!b)return;document.documentElement.style.setProperty('--a',b.dataset.c);for(const x of dots.children)x.setAttribute('aria-pressed',x===b)});
 const icon={'Ana Ekran':'M4 11 12 4l8 7v9h-5v-6H9v6H4Z','Canlı TV':'M3 7h18v12H3ZM8 3l4 4 4-4','Filmler':'M3 6h18v13H3ZM3 10h18M8 6 6 10m8-4-2 4m7-4-2 4','Diziler':'M7 3h14v14H7ZM3 7v14h14m-5-14 5 3-5 3Z','Favoriler':'M12 20C5 15 3 12 3 8.500a4.500 4.500 0 0 1 9-1 4.500 4.500 0 0 1 9 1c0 3.500-2 6.500-9 11.500Z','Ayarlar':'M4 7h9m5 0h2M4 17h2m5 0h9M13 4.500v5M11 14.500v5'};
 document.getElementById('demo').innerHTML=Object.entries(icon).map(([n,d])=>`<span><svg width="24" height="24" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><path d="${d}"/></svg>${n}</span>`).join('');
+const form=document.getElementById('form'),said=document.getElementById('said'),say=(t,bad)=>{said.textContent=t;said.className=bad?'bad':''};
+form.addEventListener('change',()=>{document.getElementById('dev').hidden=form.kind.value!=='bug'});
+form.addEventListener('submit',async e=>{e.preventDefault();
+const m=Object.fromEntries(new FormData(form)),b=form.querySelector('button');if(m.kind!=='bug')m.device='';
+if(m.body.trim().length<5){say('Mesajını yaz: en az 5 harf.',1);form.body.focus();return}
+if(!form.contact.checkValidity()){say('E-posta adresi eksik ya da yanlış. Düzelt ya da boş bırak.',1);form.contact.focus();return}
+b.disabled=true;say('Gönderiliyor…');
+try{const r=await fetch('https://arktmfmhskgddmczeupj.supabase.co/functions/v1/message',{method:'POST',headers:{'Content-Type':'application/json'},body:JSON.stringify(m),signal:AbortSignal.timeout(20000)});
+if(r.ok){form.reset();document.getElementById('dev').hidden=true;say('Mesajın bize ulaştı. Teşekkürler!')}
+else say(r.status===429?'Çok fazla mesaj geldi. Bir süre sonra yeniden dene ya da fucaxplayer@gmail.com adresine yaz.':'Mesaj gönderilemedi. Biraz sonra yeniden dene ya da fucaxplayer@gmail.com adresine yaz.',1)}
+catch{say('Sunucuya ulaşılamadı. İnternetini kontrol edip yeniden dene; yazdıkların duruyor.',1)}
+b.disabled=false});
 }</script>
 </body>
 </html>

@@ -5,6 +5,7 @@
 <a href="https://furkanayalcin.github.io/fucax-player-site/"><b>Tanıtım sayfası</b></a> &nbsp;·&nbsp;
 <a href="https://furkanayalcin.github.io/fucax-player-site/#indir"><b>İndir</b></a> &nbsp;·&nbsp;
 <a href="https://furkanayalcin.github.io/fucax-player-site/gizlilik.html">Gizlilik</a> &nbsp;·&nbsp;
+<a href="https://furkanayalcin.github.io/fucax-player-site/#yaz">Bize yaz</a> &nbsp;·&nbsp;
 <a href="https://furkanayalcin.github.io/fucax-player-site/kosullar.html">Koşullar</a>
 </p>
 
@@ -51,4 +52,4 @@ Kendi M3U, Xtream ya da Stalker listeni ekle; telefonunda, televizyonunda ve bil
 
 Uygulama bizden ya da izin verdiğimiz kişilerden alınır; kurulum dosyasını paylaşmak, satmak ya da başka adla yayınlamak yasaktır. Görüntülerdeki kanallar, takımlar, skorlar, filmler ve afişler uydurmadır. Videolar: Sintel ve Big Buck Bunny, © Blender Foundation, [CC BY 3.0](https://creativecommons.org/licenses/by/3.0/deed.tr).
 
-İletişim: fucaxplayer@gmail.com · © 2026 FUCAX Player. Bütün hakları saklıdır.
+İstek, öneri, şikâyet ve hatalar: [Bize yaz](https://furkanayalcin.github.io/fucax-player-site/#yaz) · fucaxplayer@gmail.com · © 2026 FUCAX Player. Bütün hakları saklıdır.
