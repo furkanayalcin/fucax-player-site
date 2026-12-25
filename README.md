@@ -20,6 +20,7 @@ Kendi M3U, Xtream ya da Stalker listeni ekle; telefonunda, televizyonunda ve bil
 |---|---|
 | **Canlıyı geri sar** | Canlı yayını durdur, 30 dakikaya kadar geri sar |
 | **Rehber ve kayıt** | Programa dokun: hatırlatsın ya da saati gelince kaydetsin |
+| **Canlı maçlar** | Dokuz ligin ve kupanın maçları; maça dokun, listendeki kanalı açılsın |
 | **Çoklu izleme** | Aynı ekranda dört kanala kadar |
 | **"Hepsi"** | Bütün listelerin tek liste gibi, tekrarlar birleşmiş |
 | **İndirme** | Film ve bölümleri indir, internetsiz izle |
@@ -48,6 +49,6 @@ Kendi M3U, Xtream ya da Stalker listeni ekle; telefonunda, televizyonunda ve bil
 
 ---
 
-Uygulama bizden ya da izin verdiğimiz kişilerden alınır; kurulum dosyasını paylaşmak, satmak ya da başka adla yayınlamak yasaktır. Görüntülerdeki kanallar, filmler ve afişler uydurmadır. Videolar: Sintel ve Big Buck Bunny, © Blender Foundation, [CC BY 3.0](https://creativecommons.org/licenses/by/3.0/deed.tr).
+Uygulama bizden ya da izin verdiğimiz kişilerden alınır; kurulum dosyasını paylaşmak, satmak ya da başka adla yayınlamak yasaktır. Görüntülerdeki kanallar, takımlar, skorlar, filmler ve afişler uydurmadır. Videolar: Sintel ve Big Buck Bunny, © Blender Foundation, [CC BY 3.0](https://creativecommons.org/licenses/by/3.0/deed.tr).
 
 İletişim: fucaxplayer@gmail.com · © 2026 FUCAX Player. Bütün hakları saklıdır.
