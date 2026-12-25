@@ -44,6 +44,7 @@ header img{flex:none}
 .free{margin-top:18px;font-weight:700;color:#d3daf0}
 .stage{position:relative;margin-top:clamp(36px,5vw,64px);padding-bottom:clamp(40px,7vw,90px)}
 .tv{border-radius:clamp(8px,1.2vw,18px);border:clamp(5px,.8vw,11px) solid #05070f;background:#05070f;box-shadow:0 0 0 1px #48548a,0 40px 90px #000a}
+.tv{display:block;position:relative}.try{position:absolute;left:50%;top:50%;transform:translate(-50%,-50%);display:flex;align-items:center;gap:12px;background:#fff;color:#0b1022;font-weight:900;font-size:clamp(14px,1.8vw,21px);padding:clamp(9px,1.3vw,17px) clamp(15px,2.2vw,30px);border-radius:40px;box-shadow:0 14px 40px #000b;white-space:nowrap;transition:transform .15s}.tv:hover .try{transform:translate(-50%,-50%) scale(1.05)}
 .tv img{width:100%;border-radius:clamp(3px,.6vw,8px)}
 .foot{height:clamp(10px,1.8vw,24px);width:34%;margin:0 auto;background:linear-gradient(#05070f,#1b2342);clip-path:polygon(14% 0,86% 0,100% 100%,0 100%)}
 .phone{border-radius:clamp(16px,2.6vw,38px);border:clamp(4px,.6vw,9px) solid #05070f;background:#05070f;box-shadow:0 0 0 1px #5a679f,0 30px 60px #000b;overflow:hidden}
@@ -101,7 +102,7 @@ details p{margin-top:10px;color:var(--soft);max-width:44em}
 footer{border-top:1px solid var(--line);padding-block:36px 60px}
 footer nav{display:flex;flex-wrap:wrap;gap:8px 26px;margin:16px 0}
 @media(max-width:860px){
- header .in>a:not(.brand,.go){display:none}
+ header .in>a:not(.brand,.go){display:none}.stage .phone{pointer-events:none}.try{left:37%;gap:7px}
  .facts{grid-template-columns:1fr 1fr}.pair,.pair.flip{grid-template-columns:1fr}.pair.flip>:first-child{order:0}
  .all,.steps,.get,.write{grid-template-columns:1fr}.stage .phone{width:27%;right:0}
 }
@@ -118,7 +119,7 @@ footer nav{display:flex;flex-wrap:wrap;gap:8px 26px;margin:16px 0}
 <body>
 <header><div class="in">
 <a class="brand" href="#top"><img src="img/logo.webp" width="50" height="31" alt="">FUCAX PLAYER</a>
-<a href="#ozellikler">Özellikler</a><a href="#fark">Farkı</a><a href="#sorular">Sorular</a><a href="#yaz">Bize yaz</a>
+<a href="dene.html">Uygulamayı dene</a><a href="#ozellikler">Özellikler</a><a href="#fark">Farkı</a><a href="#sorular">Sorular</a><a href="#yaz">Bize yaz</a>
 <a class="go" href="#indir">Ücretsiz indir</a>
 </div></header>
 
@@ -131,9 +132,9 @@ footer nav{display:flex;flex-wrap:wrap;gap:8px 26px;margin:16px 0}
 <div class="in">
 <h1>Canlı TV, film ve dizilerin tek bir yerde</h1>
 <p class="lead">Listeni bir kez ekle. Telefonunda, televizyonunda ve bilgisayarında aynı kanallar, aynı favoriler, kaldığın yer.</p>
-<div class="row"><a class="btn" href="#indir"><svg width="20" height="20" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.6" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M12 3v12m-5-5 5 5 5-5M4 21h16"/></svg>Ücretsiz indir</a><a class="btn two" href="#ozellikler">Neler yapıyor?</a></div>
+<div class="row"><a class="btn" href="#indir"><svg width="20" height="20" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.6" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M12 3v12m-5-5 5 5 5-5M4 21h16"/></svg>Ücretsiz indir</a><a class="btn two" href="dene.html"><svg width="20" height="20" viewBox="0 0 24 24" fill="currentColor" aria-hidden="true"><path d="M7 4v16l13-8Z"/></svg>Kurmadan dene</a></div>
 <p class="free">Ücretsiz ve reklamsız. Android, Android TV, Google TV ve Windows için.</p>
-<div class="stage"><div class="tv"><img src="img/home.webp" width="1600" height="900" alt="FUCAX Player ana ekranı: öne çıkan filmler, favoriler ve yan menü"></div><div class="foot"></div><div class="phone"><img src="img/p-home.webp" width="520" height="1088" alt="Aynı ana ekran telefonda"></div></div>
+<div class="stage"><a class="tv" href="dene.html"><span class="try"><svg width="26" height="26" viewBox="0 0 24 24" fill="currentColor" aria-hidden="true"><path d="M7 4v16l13-8Z"/></svg>Dokun, uygulamayı gez</span><img src="img/home.webp" width="1600" height="900" alt="FUCAX Player ana ekranı: öne çıkan filmler, favoriler ve yan menü"></a><div class="foot"></div><div class="phone"><img src="img/p-home.webp" width="520" height="1088" alt="Aynı ana ekran telefonda"></div></div>
 </div></div>
 
 <div class="in facts"><p><b>0 TL</b>Ücretsiz</p><p><b>0</b>Reklam</p><p><b>14</b>Arayüz dili</p><p><b>4</b>Aynı anda izlenen kanal</p></div>
@@ -209,7 +210,7 @@ footer nav{display:flex;flex-wrap:wrap;gap:8px 26px;margin:16px 0}
 </div></section>
 
 <section id="indir" class="tint"><div class="in">
-<h2>Ücretsiz indir</h2><p class="lead" style="margin-top:14px">Yeni sürüm çıkınca uygulama kendisi haber verir.</p>
+<h2>Ücretsiz indir</h2><p class="lead" style="margin-top:14px">Yeni sürüm çıkınca uygulama kendisi haber verir. Önce görmek istersen <a href="dene.html">kurmadan dene</a>.</p>
 <div class="get">
 <a href="telefon.apk"><svg width="40" height="40" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8" aria-hidden="true"><rect x="6" y="2" width="12" height="20" rx="3"/><path d="M10.5 18.5h3"/></svg><b>Telefon ve tablet</b><span>Android, 95 MB</span></a>
 <a href="tv.apk"><svg width="40" height="40" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8" aria-hidden="true"><rect x="2" y="4" width="20" height="13" rx="2"/><path d="M8 21h8"/></svg><b>Televizyon</b><span>Android TV ve Google TV, 95 MB</span></a>
@@ -221,6 +222,8 @@ footer nav{display:flex;flex-wrap:wrap;gap:8px 26px;margin:16px 0}
 <section id="sorular"><div class="in">
 <h2 style="margin-bottom:22px">Sorular</h2>
 <details open><summary>İçinde kanal ya da film var mı?</summary><p>Hayır. FUCAX Player yalnızca bir oynatıcıdır; içinde kanal, film ya da liste yoktur, yayın barındırmaz ve satmaz. İzleme hakkın olan kendi listeni eklersin.</p></details>
+<details><summary>Kurmadan nasıl göründüğünü görebilir miyim?</summary><p>Evet. <a href="dene.html">Tarayıcıda dene</a>: menüleri gez, uydurma filmleri ve kanalları izle, ayarları değiştir. Bir şey kurulmaz, hesap istenmez, cihazına dosya inmez.</p></details>
+<details><summary>Dosya güvenli mi, neden uyarı çıkıyor?</summary><p>Uygulama mağazada olmadığı ve Windows dosyası imzasız olduğu için telefonun ya da bilgisayarın genel bir uyarı gösterir. Yalnızca bu sayfadan indir. İçin rahat etsin istersen indirdiğin dosyayı kurmadan önce <a href="https://www.virustotal.com/gui/home/upload">VirusTotal</a>'a yükleyip onlarca virüs tarayıcısına denetletebilirsin.</p></details>
 <details><summary>Gerçekten ücretsiz mi?</summary><p>Evet. Ücret alınmaz, reklam gösterilmez.</p></details>
 <details><summary>Neden hesap açıyorum?</summary><p>Listelerin (giriş bilgileriyle), favorilerin ve izleme geçmişin hesabında saklanır, öbür cihazlarına da oradan gelir. Bu bilgileri FUCAX yönetimi görebilir. Neyin nerede durduğu <a href="gizlilik.html">gizlilik politikasında</a> yazar; hesabını istediğin an silebilirsin.</p></details>
 <details><summary>Google ile giriş ne işe yarar?</summary><p>Ayrı bir şifre belirlemeden girersin. Google'dan yalnızca e-posta adresin, adın ve profil resmin alınır; hesabını tanımak için kullanılır.</p></details>

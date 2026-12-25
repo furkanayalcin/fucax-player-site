@@ -3,6 +3,7 @@
 <p align="center"><b>Canlı TV, film ve dizilerin tek bir yerde. Ücretsiz ve reklamsız.</b></p>
 <p align="center">
 <a href="https://furkanayalcin.github.io/fucax-player-site/"><b>Tanıtım sayfası</b></a> &nbsp;·&nbsp;
+<a href="https://furkanayalcin.github.io/fucax-player-site/dene.html"><b>Kurmadan dene</b></a> &nbsp;·&nbsp;
 <a href="https://furkanayalcin.github.io/fucax-player-site/#indir"><b>İndir</b></a> &nbsp;·&nbsp;
 <a href="https://furkanayalcin.github.io/fucax-player-site/gizlilik.html">Gizlilik</a> &nbsp;·&nbsp;
 <a href="https://furkanayalcin.github.io/fucax-player-site/#yaz">Bize yaz</a> &nbsp;·&nbsp;
